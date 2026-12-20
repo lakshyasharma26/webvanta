@@ -361,7 +361,7 @@
     <div class="max-w-7xl mx-auto glass-nav rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-sm">
       
       <!-- Brand Logo -->
-      <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+      <a href="index.html" class="flex items-center gap-3 group">
         <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-zinc-800 p-[2px] shadow-sm group-hover:scale-105 transition-transform flex items-center justify-center overflow-hidden border border-base">
           <img src="images/logo.jpeg" alt="WEBVANTA Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-[10px]">
           <div class="hidden w-full h-full items-center justify-center">
@@ -382,12 +382,12 @@
 
       <!-- Desktop Multi-Page Navigation Links -->
       <nav class="hidden lg:flex items-center gap-1.5 text-xs font-semibold tracking-wide">
-        <a href="#home" data-nav="home" onclick="navigateTo('home'); return false;" class="nav-item active px-3.5 py-2 rounded-xl transition-all">Home</a>
-        <a href="#about" data-nav="about" onclick="navigateTo('about'); return false;" class="nav-item px-3.5 py-2 rounded-xl transition-all">About Us</a>
-        <a href="#services" data-nav="services" onclick="navigateTo('services'); return false;" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Services</a>
-        <a href="#work" data-nav="work" onclick="navigateTo('work'); return false;" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Work</a>
-        <a href="#blog" data-nav="blog" onclick="navigateTo('blog'); return false;" class="nav-item px-3.5 py-2 rounded-xl transition-all">Insights &amp; Blog</a>
-        <a href="#contact" data-nav="contact" onclick="navigateTo('contact'); return false;" class="nav-item px-3.5 py-2 rounded-xl transition-all">Contact Us</a>
+        <a href="index.html" class="nav-item active px-3.5 py-2 rounded-xl transition-all">Home</a>
+        <a href="about.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">About Us</a>
+        <a href="service.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Services</a>
+        <a href="work.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Work</a>
+        <a href="blog.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Insights &amp; Blog</a>
+        <a href="contact.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Contact Us</a>
       </nav>
 
       <!-- Right Actions: Theme Switcher + Start Project CTA -->
@@ -412,27 +412,27 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 glass-nav rounded-2xl p-5 flex flex-col gap-2 shadow-xl">
-      <a href="#home" data-nav="home" onclick="navigateTo('home'); closeMobileNav(); return false;" class="nav-item active py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="index.html" class="nav-item active py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-house mr-2.5"></i> Home</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
-      <a href="#about" data-nav="about" onclick="navigateTo('about'); closeMobileNav(); return false;" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="about.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-building mr-2.5"></i> About Us</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
-      <a href="#services" data-nav="services" onclick="navigateTo('services'); closeMobileNav(); return false;" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="service.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-layer-group mr-2.5"></i> Our Services</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
-      <a href="#work" data-nav="work" onclick="navigateTo('work'); closeMobileNav(); return false;" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="work.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-briefcase mr-2.5"></i> Our Work</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
-      <a href="#blog" data-nav="blog" onclick="navigateTo('blog'); closeMobileNav(); return false;" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="blog.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-newspaper mr-2.5"></i> Insights &amp; Blog</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
-      <a href="#contact" data-nav="contact" onclick="navigateTo('contact'); closeMobileNav(); return false;" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
+      <a href="contact.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold text-left flex items-center justify-between">
         <span><i class="fa-solid fa-paper-plane mr-2.5"></i> Contact Us</span>
         <i class="fa-solid fa-chevron-right text-[10px] opacity-70"></i>
       </a>
@@ -481,12 +481,12 @@
                 <i class="fa-solid fa-rocket text-xs"></i>
               </button>
 
-              <button onclick="navigateTo('work')" class="px-6 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:opacity-90 transition-all flex items-center gap-2">
+              <button onclick="window.location.href='work.html'" class="px-6 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:opacity-90 transition-all flex items-center gap-2">
                 <i class="fa-solid fa-layer-group text-sm text-[#E63926]"></i>
                 <span>Explore All Work</span>
               </button>
 
-              <button onclick="navigateTo('blog')" class="px-6 py-3.5 rounded-xl font-semibold text-xs uppercase tracking-wider surface-card text-main flex items-center gap-2">
+              <button onclick="window.location.href='blog.html'" class="px-6 py-3.5 rounded-xl font-semibold text-xs uppercase tracking-wider surface-card text-main flex items-center gap-2">
                 <span>Read Insights</span>
                 <i class="fa-solid fa-arrow-right text-xs text-[#E63926]"></i>
               </button>
@@ -560,14 +560,14 @@
 
                   <!-- Quick Page Jump Cards inside Console -->
                   <div class="grid grid-cols-2 gap-3">
-                    <button onclick="navigateTo('about')" class="text-left surface-subtle hover:border-[#E63926] p-3.5 rounded-xl border border-base transition-all group">
+                    <button onclick="window.location.href='about.html'" class="text-left surface-subtle hover:border-[#E63926] p-3.5 rounded-xl border border-base transition-all group">
                       <span class="text-[10px] uppercase text-[#E63926] font-bold tracking-wider block">01 // Story</span>
                       <span class="text-xs font-bold text-main mt-0.5 flex items-center justify-between">
                         <span>About Webvanta</span>
                         <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-1 transition-transform text-[#E63926]"></i>
                       </span>
                     </button>
-                    <button onclick="navigateTo('blog')" class="text-left surface-subtle hover:border-[#E63926] p-3.5 rounded-xl border border-base transition-all group">
+                    <button onclick="window.location.href='blog.html'" class="text-left surface-subtle hover:border-[#E63926] p-3.5 rounded-xl border border-base transition-all group">
                       <span class="text-[10px] uppercase text-[#E63926] font-bold tracking-wider block">02 // Journal</span>
                       <span class="text-xs font-bold text-main mt-0.5 flex items-center justify-between">
                         <span>Insights &amp; Blog</span>
@@ -580,7 +580,7 @@
                     <span class="flex items-center gap-2">
                       <i class="fa-brands fa-whatsapp text-[#E63926] text-base"></i> Direct Founder Desk
                     </span>
-                    <button onclick="navigateTo('contact')" class="text-[#E63926] hover:underline font-extrabold text-[11px] uppercase tracking-wider">Connect →</button>
+                    <button onclick="window.location.href='contact.html'" class="text-[#E63926] hover:underline font-extrabold text-[11px] uppercase tracking-wider">Connect →</button>
                   </div>
                 </div>
               </div>
@@ -651,7 +651,7 @@
                   Why WEBVANTA Leads in Web Engineering &amp; Brand Mastery
                 </h2>
               </div>
-              <button onclick="navigateTo('about')" class="text-xs font-extrabold uppercase tracking-wider text-main hover:text-[#E63926] flex items-center gap-2 transition-colors">
+              <button onclick="window.location.href='about.html'" class="text-xs font-extrabold uppercase tracking-wider text-main hover:text-[#E63926] flex items-center gap-2 transition-colors">
                 <span>Read Our Full Story</span> <i class="fa-solid fa-arrow-right text-[#E63926]"></i>
               </button>
             </div>
@@ -710,7 +710,7 @@
                   WEBVANTA Full-Stack Digital &amp; Design Services
                 </h2>
               </div>
-              <button onclick="navigateTo('services')" class="px-5 py-2.5 rounded-xl btn-accent text-xs font-bold uppercase tracking-wider shadow self-start md:self-auto">
+              <button onclick="window.location.href='service.html'" class="px-5 py-2.5 rounded-xl btn-accent text-xs font-bold uppercase tracking-wider shadow self-start md:self-auto">
                 Explore All 8 Services →
               </button>
             </div>
@@ -798,7 +798,7 @@
                 Featured Web Systems &amp; Brand Labels
               </h2>
             </div>
-            <button onclick="navigateTo('work')" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:bg-[#E63926] hover:text-white text-xs font-extrabold uppercase tracking-wider transition-all self-start sm:self-auto">
+            <button onclick="window.location.href='work.html'" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:bg-[#E63926] hover:text-white text-xs font-extrabold uppercase tracking-wider transition-all self-start sm:self-auto">
               Inspect All Service Work →
             </button>
           </div>
@@ -819,7 +819,7 @@
                 Latest Engineering, SEO &amp; Branding Insights
               </h2>
             </div>
-            <button onclick="navigateTo('blog')" class="text-xs font-extrabold uppercase tracking-wider text-main hover:text-[#E63926] flex items-center gap-2 transition-colors">
+            <button onclick="window.location.href='blog.html'" class="text-xs font-extrabold uppercase tracking-wider text-main hover:text-[#E63926] flex items-center gap-2 transition-colors">
               <span>Explore All Articles</span> <i class="fa-solid fa-arrow-right text-[#E63926]"></i>
             </button>
           </div>
@@ -841,10 +841,10 @@
             </p>
           </div>
           <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
-            <button onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-xl btn-accent font-bold text-xs uppercase tracking-wider shadow-md">
+            <button onclick="window.location.href='contact.html'" class="px-6 py-3.5 rounded-xl btn-accent font-bold text-xs uppercase tracking-wider shadow-md">
               Contact Us Now →
             </button>
-            <button onclick="navigateTo('services')" class="px-5 py-3.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-bold text-xs uppercase tracking-wider transition-all">
+            <button onclick="window.location.href='service.html'" class="px-5 py-3.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-bold text-xs uppercase tracking-wider transition-all">
               View All Services
             </button>
           </div>
@@ -933,10 +933,10 @@
               </div>
 
               <div class="pt-3 flex flex-wrap gap-3">
-                <button onclick="navigateTo('work')" class="px-5 py-2.5 rounded-xl btn-accent font-bold text-xs uppercase tracking-wider">
+                <button onclick="window.location.href='work.html'" class="px-5 py-2.5 rounded-xl btn-accent font-bold text-xs uppercase tracking-wider">
                   Inspect Our Portfolio →
                 </button>
-                <button onclick="navigateTo('blog')" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-bold text-xs uppercase tracking-wider transition-all">
+                <button onclick="window.location.href='blog.html'" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-bold text-xs uppercase tracking-wider transition-all">
                   Read Studio Insights
                 </button>
               </div>
@@ -1560,7 +1560,7 @@
         
         <!-- Brand Column -->
         <div class="col-span-2 space-y-3 pb-4 lg:pb-0 border-b lg:border-b-0 border-base">
-          <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3">
+          <a href="index.html" class="flex items-center gap-3">
             <div class="w-9 h-9 rounded-xl bg-slate-900 dark:bg-zinc-800 p-[1.5px] flex items-center justify-center overflow-hidden border border-base">
               <img src="images/logo.jpeg" alt="WEBVANTA" class="w-full h-full object-cover rounded-[10px]">
             </div>
@@ -1580,12 +1580,12 @@
         <div class="col-span-1">
           <h4 class="font-display font-bold text-xs text-main uppercase tracking-wider mb-3">Pages</h4>
           <ul class="space-y-2 text-xs text-sub">
-            <li><a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-[#E63926] transition-colors">Home</a></li>
-            <li><a href="#about" onclick="navigateTo('about'); return false;" class="hover:text-[#E63926] transition-colors">About Us</a></li>
-            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#E63926] transition-colors">Our Services</a></li>
-            <li><a href="#work" onclick="navigateTo('work'); return false;" class="hover:text-[#E63926] transition-colors">Our Work</a></li>
-            <li><a href="#blog" onclick="navigateTo('blog'); return false;" class="hover:text-[#E63926] transition-colors">Insights &amp; Blog</a></li>
-            <li><a href="#contact" onclick="navigateTo('contact'); return false;" class="hover:text-[#E63926] transition-colors">Contact Us</a></li>
+            <li><a href="index.html" class="hover:text-[#E63926] transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-[#E63926] transition-colors">About Us</a></li>
+            <li><a href="service.html" class="hover:text-[#E63926] transition-colors">Our Services</a></li>
+            <li><a href="work.html" class="hover:text-[#E63926] transition-colors">Our Work</a></li>
+            <li><a href="blog.html" class="hover:text-[#E63926] transition-colors">Insights &amp; Blog</a></li>
+            <li><a href="contact.html" class="hover:text-[#E63926] transition-colors">Contact Us</a></li>
           </ul>
         </div>
 

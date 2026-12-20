@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Contact Us | WEBVANTA — Web Development &amp; Brand Design Studio</title>
+  <meta name="description" content="Connect with WEBVANTA via WhatsApp, email, or project brief. Headquartered in Hapur (Delhi NCR), serving India and global brands.">
+  <meta name="author" content="WEBVANTA — Lakshya Sharma">
+  <meta name="theme-color" content="#FFFFFF" id="meta-theme-color">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23111827'/><path d='M22 28L36 74L50 42L64 74L78 28' fill='none' stroke='%23E63926' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('webvanta-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'], display: ['"Space Grotesk"', 'sans-serif'] },
+          colors: { accent: { 400: '#F05442', 500: '#E63926', 600: '#C82C1B' } }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-canvas: #FFFFFF; --bg-subtle: #F8FAFC; --bg-card: #FFFFFF; --bg-card-alt: #F1F5F9;
+      --bg-nav: rgba(255, 255, 255, 0.88); --text-primary: #0F172A; --text-secondary: #475569;
+      --text-muted: #64748B; --border-subtle: #E2E8F0; --accent: #E63926;
+      --card-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.06);
+      --card-shadow-hover: 0 20px 38px -14px rgba(15, 23, 42, 0.12);
+    }
+    html.dark {
+      --bg-canvas: #09090B; --bg-subtle: #111114; --bg-card: #141417; --bg-card-alt: #1C1C21;
+      --bg-nav: rgba(17, 17, 20, 0.88); --text-primary: #F8FAFC; --text-secondary: #A1A1AA;
+      --text-muted: #71717A; --border-subtle: #27272A; --accent: #E63926;
+      --card-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.5);
+      --card-shadow-hover: 0 20px 38px -14px rgba(0, 0, 0, 0.75);
+    }
+    body { background-color: var(--bg-canvas); color: var(--text-primary); transition: background-color 0.25s ease, color 0.25s ease; }
+    .glass-nav { background: var(--bg-nav); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--border-subtle); }
+    .surface-card { background-color: var(--bg-card); border: 1px solid var(--border-subtle); box-shadow: var(--card-shadow); transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    .surface-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--card-shadow-hover); }
+    .surface-subtle { background-color: var(--bg-subtle); border-color: var(--border-subtle); }
+    .surface-pill { background-color: var(--bg-card-alt); border: 1px solid var(--border-subtle); color: var(--text-primary); }
+    .text-main { color: var(--text-primary); } .text-sub { color: var(--text-secondary); } .text-dim { color: var(--text-muted); } .border-base { border-color: var(--border-subtle); }
+    .btn-accent { background: linear-gradient(135deg, #E63926 0%, #C82C1B 100%); color: #FFFFFF; transition: all 0.25s ease; }
+    .btn-accent:hover { background: linear-gradient(135deg, #F05442 0%, #E63926 100%); box-shadow: 0 10px 24px -6px rgba(230, 57, 38, 0.45); }
+    .nav-item { color: var(--text-secondary); }
+    .nav-item:hover { color: var(--text-primary); background-color: var(--bg-card-alt); }
+    .nav-item.active { color: #FFFFFF; background-color: #E63926; box-shadow: 0 4px 14px rgba(230, 57, 38, 0.3); }
+  </style>
+</head>
+<body class="font-sans selection:bg-[#E63926] selection:text-white overflow-x-hidden relative min-h-screen flex flex-col">
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="fixed top-0 left-0 right-0 z-40 py-3.5 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto glass-nav rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-sm">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-zinc-800 p-[2px] flex items-center justify-center overflow-hidden border border-base">
+          <img src="images/logo.jpeg" alt="WEBVANTA Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-[10px]">
+          <div class="hidden w-full h-full items-center justify-center">
+            <svg class="w-5 h-5 text-[#E63926]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 4 14 5-10 5 10 4-14"/></svg>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-xl tracking-wider text-main leading-none">WEB<span class="text-[#E63926]">VANTA</span></span>
+          <span class="text-[9px] uppercase tracking-widest text-dim font-bold mt-1">Digital &amp; Brand Studio</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1.5 text-xs font-semibold tracking-wide">
+        <a href="index.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Home</a>
+        <a href="about.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">About Us</a>
+        <a href="service.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Services</a>
+        <a href="work.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Our Work</a>
+        <a href="blog.html" class="nav-item px-3.5 py-2 rounded-xl transition-all">Insights &amp; Blog</a>
+        <a href="contact.html" class="nav-item active px-3.5 py-2 rounded-xl transition-all">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button onclick="toggleTheme()" class="w-10 h-10 rounded-xl surface-pill flex items-center justify-center text-main hover:border-[#E63926] transition-all">
+          <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+        </button>
+        <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl surface-pill flex items-center justify-center text-main">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 glass-nav rounded-2xl p-5 flex flex-col gap-2 shadow-xl">
+      <a href="index.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold">Home</a>
+      <a href="about.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold">About Us</a>
+      <a href="service.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold">Our Services</a>
+      <a href="work.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold">Our Work</a>
+      <a href="blog.html" class="nav-item py-2.5 px-4 rounded-xl text-sm font-semibold">Insights &amp; Blog</a>
+      <a href="contact.html" class="nav-item active py-2.5 px-4 rounded-xl text-sm font-semibold">Contact Us</a>
+    </div>
+  </header>
+
+  <div id="toast-container" class="fixed top-24 right-5 z-50 flex flex-col gap-3 pointer-events-none"></div>
+
+  <!-- MAIN CONTACT CONTENT -->
+  <main class="relative z-10 pt-24 flex-1">
+    <section class="max-w-7xl mx-auto px-4 sm:px-8 py-8 sm:py-12 space-y-12">
+      
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-white bg-[#E63926] px-3.5 py-1.5 rounded-lg">Contact &amp; Social Connect</span>
+        <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-main">Let’s Build Something <span class="text-[#E63926]">Extraordinary Together</span></h1>
+        <p class="text-sub text-sm sm:text-base">Connect via our direct social channels, instant WhatsApp desk, or send a structured project brief below.</p>
+      </div>
+
+      <!-- Social & Contact Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href="https://wa.me/917668133191?text=Hello%20WEBVANTA,%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="surface-card rounded-2xl p-5 flex flex-col justify-between group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-whatsapp"></i></div>
+            <span class="px-2.5 py-1 rounded-full bg-[#E63926] text-white text-[10px] font-bold uppercase">Fastest Reply</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">WhatsApp Desk</h3><p class="text-xs text-sub mt-0.5">+91 7668133191</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-[#E63926]"><span>Chat Now</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></div>
+        </a>
+
+        <div onclick="copyOfficialEmail()" class="surface-card rounded-2xl p-5 flex flex-col justify-between group cursor-pointer">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-2xl transition-colors"><i class="fa-regular fa-envelope"></i></div>
+            <span class="px-2.5 py-1 rounded-full surface-pill text-[10px] font-bold uppercase">Click to Copy</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">Official Email</h3><p class="text-xs text-sub mt-0.5">webvanta271@gmail.com</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-main"><span>Copy Email Address</span><i class="fa-regular fa-copy text-xs"></i></div>
+        </div>
+
+        <a href="https://www.instagram.com/webvanta.tech?bqrl=MTAweDNtOGFxeTIweQ==" target="_blank" rel="noopener noreferrer" class="surface-card rounded-2xl p-5 flex flex-col justify-between group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-instagram"></i></div>
+            <span class="px-2.5 py-1 rounded-full bg-[#E63926] text-white text-[10px] font-bold uppercase">Connect Us</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">Instagram</h3><p class="text-xs text-sub mt-0.5">@webvanta.tech</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-[#E63926]"><span>Visit Profile</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></div>
+        </a>
+
+        <a href="https://github.com/lakshyasharma26" target="_blank" rel="noopener noreferrer" class="surface-card rounded-2xl p-5 flex flex-col justify-between group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-github"></i></div>
+            <span class="px-2.5 py-1 rounded-full surface-pill text-[10px] font-bold uppercase">Open Source</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">GitHub Engineering</h3><p class="text-xs text-sub mt-0.5">github.com/lakshyasharma26</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-main"><span>Inspect Repositories</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></div>
+        </a>
+
+        <a href="https://www.instagram.com/webvanta.tech?bqrl=MTAweDNtOGFxeTIweQ==" target="_blank" rel="noopener noreferrer" class="surface-card rounded-2xl p-5 flex flex-col justify-between group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-linkedin-in"></i></div>
+            <span class="px-2.5 py-1 rounded-full surface-pill text-[10px] font-bold uppercase">Network</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">LinkedIn</h3><p class="text-xs text-sub mt-0.5">WEBVANTA Digital Studio</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-main"><span>Connect</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></div>
+        </a>
+
+        <a href="tel:+917668133191" class="surface-card rounded-2xl p-5 flex flex-col justify-between group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-zinc-800 text-white group-hover:bg-[#E63926] flex items-center justify-center text-xl transition-colors"><i class="fa-solid fa-phone-volume"></i></div>
+            <span class="px-2.5 py-1 rounded-full surface-pill text-[10px] font-bold uppercase">10 AM – 8 PM IST</span>
+          </div>
+          <div><h3 class="font-display font-bold text-base text-main">Telephone Desk</h3><p class="text-xs text-sub mt-0.5">+91 7668133191</p></div>
+          <div class="pt-4 mt-4 border-t border-base flex items-center justify-between text-xs font-extrabold text-main"><span>Call Direct</span><i class="fa-solid fa-phone text-[10px]"></i></div>
+        </a>
+      </div>
+
+      <!-- Location & Map Card -->
+      <div class="surface-card rounded-3xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center border-2 border-[#E63926]/30">
+        <div class="lg:col-span-6 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#E63926]/10 text-[#E63926] text-xs font-extrabold uppercase tracking-wider">
+            <i class="fa-solid fa-location-dot"></i> WEBVANTA Studio Location
+          </div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-main">Headquartered in Hapur (Delhi NCR), Serving India &amp; Global Clients</h2>
+          <p class="text-xs sm:text-sm text-sub leading-relaxed">
+            Hapur, Delhi NCR, Uttar Pradesh 245101, India. Mon – Sat: 10:00 AM – 8:00 PM IST.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=Hapur,Uttar+Pradesh,India" target="_blank" class="px-4 py-2.5 rounded-xl btn-accent text-xs font-bold uppercase tracking-wider">Open Google Maps</a>
+            <a href="tel:+917668133191" class="px-4 py-2.5 rounded-xl bg-slate-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-xs font-bold uppercase tracking-wider">+91 7668133191</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="w-full h-64 sm:h-72 rounded-2xl overflow-hidden border border-base">
+            <iframe title="WEBVANTA Location" src="https://www.openstreetmap.org/export/embed.html?bbox=77.7450%2C28.7100%2C77.8050%2C28.7500&amp;layer=mapnik&amp;marker=28.7306%2C77.7759" class="w-full h-full border-0" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form + FAQ Accordion -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7">
+          <div class="surface-card rounded-3xl p-6 sm:p-8">
+            <h2 class="font-display font-extrabold text-2xl text-main mb-1">Start Your Project With Webvanta</h2>
+            <p class="text-xs text-sub mb-6">Complete the project brief below to receive a customized milestone roadmap within 24 hours.</p>
+            <form id="agency-contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">Full Name *</label>
+                  <input type="text" id="form-name" required placeholder="Alex Turner" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base focus:border-[#E63926] focus:outline-none text-main text-xs">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">Business / Company Name</label>
+                  <input type="text" id="form-business" placeholder="Turner Ventures Pvt Ltd" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base focus:border-[#E63926] focus:outline-none text-main text-xs">
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">Email Address *</label>
+                  <input type="email" id="form-email" required placeholder="alex@company.com" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base focus:border-[#E63926] focus:outline-none text-main text-xs">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">WhatsApp / Phone *</label>
+                  <input type="tel" id="form-phone" required placeholder="+91 98765 00000" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base focus:border-[#E63926] focus:outline-none text-main text-xs">
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">Country *</label>
+                  <select id="form-country" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base text-main text-xs">
+                    <option value="India">India</option><option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option><option value="UAE / Middle East">UAE / Middle East</option>
+                    <option value="Canada">Canada</option><option value="Other International">Other International</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-main mb-1">Service Required *</label>
+                  <select id="form-service" class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base text-main text-xs">
+                    <option value="Label, Logo & Graphic Designing">Label, Logo &amp; Graphic Designing</option>
+                    <option value="Website Development">Website Development</option>
+                    <option value="E-Commerce Development">E-Commerce Development</option>
+                    <option value="CRM & ERP Solutions">CRM &amp; ERP Solutions</option>
+                    <option value="SEO Optimization">SEO Optimization</option>
+                    <option value="Social Media Marketing">Social Media Marketing</option>
+                    <option value="Digital Marketing & Paid Ads">Digital Marketing &amp; Ads</option>
+                    <option value="Website Maintenance & SLAs">Website Maintenance &amp; SLAs</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-main mb-1">Project Scope &amp; Key Features *</label>
+                <textarea id="form-message" rows="3" required placeholder="Describe your website, CRM portal, or product label/logo design specifications..." class="w-full px-4 py-2.5 rounded-xl surface-subtle border border-base focus:border-[#E63926] focus:outline-none text-main text-xs"></textarea>
+              </div>
+              <button type="submit" id="form-submit-btn" class="w-full py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider btn-accent shadow-md flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-base"></i><span>Submit &amp; Discuss via WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#E63926]">Common Questions</span>
+            <h3 class="font-display font-bold text-2xl text-main mt-1">Frequently Asked Questions</h3>
+          </div>
+          <div class="space-y-3" id="faq-accordion-container"></div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-base surface-subtle relative z-10 pt-10 pb-8 px-4 sm:px-8 mt-12">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-sub gap-4">
+      <div>&copy; 2026 WEBVANTA. All rights reserved.</div>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-[#E63926]">Home</a>
+        <a href="blog.html" class="hover:text-[#E63926]">Insights &amp; Blog</a>
+        <a href="contact.html" class="text-[#E63926] font-bold">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const FAQS_DATA = [
+      { q: "What file formats do we receive for Label & Logo Graphic Design?", a: "You receive complete print-ready vector files (CDR, AI, EPS, Print PDF with bleed marks) along with transparent high-resolution PNG, SVG, and 3D product mockups." },
+      { q: "How long does it take to design and launch a website?", a: "Standard 3 to 6 page business websites are delivered within 5 to 10 working days. Custom e-commerce platforms and CRM/ERP systems take 2 to 4 weeks depending on scope." },
+      { q: "Do you provide hosting and domain name support?", a: "Yes. We assist with registering your domain and configuring high-speed cloud hosting (Vercel, Netlify, AWS) with 100% account ownership under your company." },
+      { q: "What happens after the project is deployed?", a: "Every software build includes 30 to 45 days of complimentary bug fixes and stabilization, plus optional ongoing maintenance and SEO support." },
+      { q: "Will we receive complete source code and artwork ownership?", a: "100% yes. Upon final milestone settlement, complete source code, Git repositories, and editable vector graphic files are transferred unconditionally to you." }
+    ];
+
+    function updateThemeUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const icon = document.getElementById('theme-icon');
+      if (icon) icon.className = isDark ? 'fa-solid fa-sun text-sm text-amber-400' : 'fa-solid fa-moon text-sm';
+    }
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('webvanta-theme', isDark ? 'dark' : 'light');
+      updateThemeUI();
+    }
+    function showToast(msg) {
+      const c = document.getElementById('toast-container');
+      const t = document.createElement('div');
+      t.className = 'surface-card px-4 py-3 rounded-xl border-2 border-[#E63926] text-xs font-bold text-main flex items-center gap-3 shadow-xl pointer-events-auto';
+      t.innerHTML = `<i class="fa-solid fa-circle-check text-[#E63926]"></i><span>${msg}</span>`;
+      c.appendChild(t);
+      setTimeout(() => t.remove(), 3200);
+    }
+    function copyOfficialEmail() {
+      navigator.clipboard?.writeText("webvanta271@gmail.com");
+      showToast("Official email copied to clipboard!");
+    }
+    function renderFAQs() {
+      document.getElementById('faq-accordion-container').innerHTML = FAQS_DATA.map((f, i) => `
+        <div class="surface-card rounded-2xl p-4 cursor-pointer" onclick="document.getElementById('faq-ans-${i}').classList.toggle('hidden'); document.getElementById('faq-icon-${i}').classList.toggle('rotate-180');">
+          <div class="flex items-center justify-between text-main font-semibold text-xs sm:text-sm gap-3">
+            <span>${f.q}</span><i class="fa-solid fa-chevron-down text-xs text-[#E63926] transition-transform" id="faq-icon-${i}"></i>
+          </div>
+          <div class="hidden text-xs text-sub pt-3 leading-relaxed border-t border-base mt-3" id="faq-ans-${i}">${f.a}</div>
+        </div>`).join('');
+    }
+
+    document.getElementById('agency-contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const waText = `*New Project Request — WEBVANTA*\n----------------------------------------\n*Client Name:* ${document.getElementById('form-name').value}\n*Company:* ${document.getElementById('form-business').value || 'N/A'}\n*Email:* ${document.getElementById('form-email').value}\n*Phone:* ${document.getElementById('form-phone').value}\n*Country:* ${document.getElementById('form-country').value}\n*Service:* ${document.getElementById('form-service').value}\n*Details:* ${document.getElementById('form-message').value}`;
+      showToast("Opening WhatsApp with your project brief...");
+      window.open(`https://wa.me/917668133191?text=${encodeURIComponent(waText)}`, '_blank');
+      e.target.reset();
+    });
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    window.onload = () => { updateThemeUI(); renderFAQs(); };
+  </script>
+</body>
+</html>
